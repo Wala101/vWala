@@ -18,6 +18,10 @@ export default defineConfig({
         'view-market': 'view-market.html',
         'criar': 'criar-aposta.html',
         token: 'token.html',
+
+              // Documentos para o Google OAuth
+        'politica-de-privacidade': 'politica-de-privacidade.html',
+        'termos-de-servico': 'termos-de-servico.html',
       },
     },
   },
